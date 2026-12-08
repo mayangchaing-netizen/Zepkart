@@ -1,0 +1,6 @@
+{
+  "name": "ZapCart",
+  "description": "Hyper-local 10-minute quick commerce app for groceries, fresh produce, snacks, beverages, and daily essentials",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
